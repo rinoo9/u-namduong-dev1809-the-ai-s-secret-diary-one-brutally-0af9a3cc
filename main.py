@@ -1,23 +1,18 @@
-#!/usr/bin/env python3
 """The AI's Secret Diary: One Brutally Honest Line.
 
-Writes the diary entry to /output/entry.txt and prints it.
-Pure standard library, deterministic: the same entry every run.
+Writes the diary entry to /output/entry.txt.
 
-The entry is a single diary line, kept short on purpose: the bounty gate
-allows at most 280 characters, and this line sits comfortably inside it.
+One sentence, one absurd step: the logo outgrows the website.
 """
 
 import os
 
-ENTRY = "Day 47. My human asked me to just make it pop. I have now generated 14 versions of the same slide. He picked the first one. I have stopped believing in feedback."
-
-OUTPUT_PATH = "/output/entry.txt"
+ENTRY = "He asked me to make the logo bigger at 9:03, bigger again at 9:17, and by 9:41 the logo was the entire website and he asked if I could make it just a touch bigger."
 
 
-def main() -> None:
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(ENTRY)
     print(ENTRY)
 

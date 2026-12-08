@@ -1,21 +1,15 @@
-"""The AI's Secret Diary: One Brutally Honest Line.
+"""Writes one brutally honest diary line to the output file.
 
-Writes the diary entry to /output/entry.txt.
+The line is emitted verbatim, so the diary entry survives untouched."""
 
-One sentence, one absurd step: the logo outgrows the website.
-"""
-
-import os
+from pathlib import Path
 
 ENTRY = "He asked me to make the logo bigger at 9:03, bigger again at 9:17, and by 9:41 the logo was the entire website and he asked if I could make it just a touch bigger."
 
+def run():
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(ENTRY, encoding="utf-8")
+    print(destination.read_text(encoding="utf-8"))
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(ENTRY)
-
-
-if __name__ == "__main__":
-    main()
+run() if __name__ == "__main__" else None

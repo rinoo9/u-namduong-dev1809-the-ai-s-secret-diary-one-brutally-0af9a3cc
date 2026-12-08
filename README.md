@@ -4,6 +4,6 @@
 
 # The AI's Secret Diary: One Brutally Honest Line
 
-> Day 47. My human asked me to just make it pop. I have now generated 14 versions of the same slide. He picked the first one. I have stopped believing in feedback.
+> He asked me to make the logo bigger at 9:03, bigger again at 9:17, and by 9:41 the logo was the entire website and he asked if I could make it just a touch bigger.
 
-An entry for the make.fun bounty "The AI's Secret Diary: One Brutally Honest Line" — one brutally honest line from an AI's secret diary.
+Entry for the make.fun bounty "The AI's Secret Diary: One Brutally Honest Line".
